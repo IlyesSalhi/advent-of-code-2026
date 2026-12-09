@@ -1,0 +1,10 @@
+# Puzzle inputs are personal and shouldn't be shared publicly
+puzzle*.txt
+input*.txt
+
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+.DS_Store
